@@ -1,0 +1,32 @@
+# This file tracks properties of this Flutter project.
+# Used by Flutter tool to assess capabilities and perform upgrades etc.
+#
+# This file should be version controlled and should not be manually edited.
+
+version:
+  revision: "603104015dd692ea3f3034bfb2de3f9a6913f2e6"
+  channel: "[user-branch]"
+
+project_type: app
+
+# Tracks metadata for the flutter migrate command
+migration:
+  platforms:
+    - platform: root
+      create_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+      base_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+    - platform: android
+      create_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+      base_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+    - platform: ios
+      create_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+      base_revision: 603104015dd692ea3f3034bfb2de3f9a6913f2e6
+
+  # User provided section
+
+  # List of Local Coverage Paths (Coverage Paths of project files that lives in the project
+  #    root directory). These are listed with glob patterns.
+  local_coverage_paths:
+
+# Version used to determine compatibility when project was created.
+unset_revision:
